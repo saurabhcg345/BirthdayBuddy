@@ -3,6 +3,7 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 from datetime import date
+from pathlib import Path
 
 from database import (
     get_all_birthdays,
@@ -27,51 +28,20 @@ st.set_page_config(
 
 
 # =====================================================
-# CUSTOM DESIGN
+# GLOBAL CSS THEME
 # =====================================================
 
-st.markdown("""
-<style>
-.stApp {
-    background-color: #F7F8FC;
-}
-[data-testid="stSidebar"] {
-    background-color: #18243A;
-}
-[data-testid="stSidebar"] * {
-    color: white !important;
-}
-.main-title {
-    font-size: 38px;
-    font-weight: 800;
-    color: #18243A;
-}
-.subtitle {
-    color: #718096;
-    font-size: 15px;
-}
-.metric-card {
-    background: white;
-    padding: 22px;
-    border-radius: 15px;
-    border: 1px solid #E8ECF3;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
-}
-.metric-label {
-    color: #718096;
-    font-size: 14px;
-}
-.metric-value {
-    color: #18243A;
-    font-size: 30px;
-    font-weight: 800;
-}
-.stButton button {
-    border-radius: 9px;
-    font-weight: 600;
-}
-</style>
-""", unsafe_allow_html=True)
+CSS_FILE = Path(__file__).parent / "assets" / "style.css"
+
+if CSS_FILE.exists():
+    css = CSS_FILE.read_text(encoding="utf-8")
+
+    st.markdown(
+        f"<style>{css}</style>",
+        unsafe_allow_html=True
+    )
+else:
+    st.warning("Global stylesheet not found.")
 
 
 # =====================================================
@@ -134,6 +104,7 @@ if page == "🏠 Dashboard":
         '<div class="main-title">Birthday Dashboard 🎂</div>',
         unsafe_allow_html=True
     )
+
     st.markdown(
         '<div class="subtitle">All your special days, beautifully organised.</div>',
         unsafe_allow_html=True
@@ -221,6 +192,7 @@ if page == "🏠 Dashboard":
             use_container_width=True,
             hide_index=True
         )
+
     else:
         st.info("No upcoming birthdays in the next 30 days.")
 
@@ -230,13 +202,13 @@ if page == "🏠 Dashboard":
 
     st.divider()
     st.header("📊 Birthday Analytics")
+
     st.caption(
         "Understand how birthdays are distributed across your contacts."
     )
 
     if birthdays:
 
-        # Convert SQLite rows into normal dictionaries.
         analytics_df = pd.DataFrame(
             [dict(person) for person in birthdays]
         )
@@ -454,6 +426,7 @@ elif page == "📋 All Birthdays":
         st.info(
             "No birthdays added yet. Start by adding your first birthday!"
         )
+
 
 # =====================================================
 # UPCOMING BIRTHDAYS

@@ -1,0 +1,249 @@
+/* ==========================================
+   BIRTHDAY BUDDY — GLOBAL THEME
+   Midnight Navy + Teal + Soft Ivory
+   ========================================== */
+
+/* Main application */
+.stApp {
+    background-color: #F5F7FA;
+    color: #172B4D;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Main content area */
+section[data-testid="stMain"] {
+    background-color: #F5F7FA;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #102A43;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #F1F5F9;
+}
+
+section[data-testid="stSidebar"] .stMarkdown p {
+    color: #D8E3EE;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    color: #102A43 !important;
+    font-weight: 700 !important;
+}
+
+/* Normal text */
+p, label, li, span {
+    color: inherit;
+}
+
+/* Input labels */
+.stTextInput label,
+.stTextArea label,
+.stNumberInput label,
+.stDateInput label,
+.stSelectbox label,
+.stMultiSelect label,
+.stRadio label,
+.stCheckbox label,
+.stFileUploader label {
+    color: #172B4D !important;
+    font-weight: 600 !important;
+}
+
+/* Text inputs, date inputs, number inputs */
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stTextArea textarea {
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 9px !important;
+    caret-color: #0D9488 !important;
+}
+
+/* Placeholder text */
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder,
+.stNumberInput input::placeholder {
+    color: #64748B !important;
+    opacity: 1 !important;
+}
+
+/* Focused input */
+.stTextInput input:focus,
+.stNumberInput input:focus,
+.stDateInput input:focus,
+.stTextArea textarea:focus {
+    border: 1px solid #0D9488 !important;
+    box-shadow: 0 0 0 2px rgba(13, 148, 136, 0.15) !important;
+}
+
+/* Dropdowns and select boxes */
+.stSelectbox div[data-baseweb="select"],
+.stMultiSelect div[data-baseweb="select"] {
+    background-color: #FFFFFF !important;
+    border-radius: 9px !important;
+}
+
+.stSelectbox div[data-baseweb="select"] *,
+.stMultiSelect div[data-baseweb="select"] * {
+    color: #172B4D !important;
+}
+
+/* Dropdown popup */
+div[data-baseweb="popover"],
+div[data-baseweb="menu"] {
+    background-color: #FFFFFF !important;
+}
+
+div[data-baseweb="menu"] li,
+div[data-baseweb="menu"] li * {
+    color: #172B4D !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    background-color: #0D9488 !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 9px !important;
+    font-weight: 600 !important;
+    padding: 0.55rem 1.2rem !important;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background-color: #0F766E !important;
+    color: #FFFFFF !important;
+    border: none !important;
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748B !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #102A43 !important;
+    font-weight: 700 !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    background-color: #E9EFF5;
+    border-radius: 10px;
+    gap: 6px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #334155 !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #0D9488 !important;
+    color: #FFFFFF !important;
+}
+
+/* Tables and dataframes */
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+/* Alerts and messages */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Expanders */
+[data-testid="stExpander"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+}
+
+[data-testid="stExpander"] summary {
+    color: #102A43 !important;
+    font-weight: 600;
+}
+
+/* Form containers */
+[data-testid="stForm"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Checkboxes and radio buttons */
+.stCheckbox label,
+.stRadio label {
+    color: #172B4D !important;
+}
+
+/* Links */
+a {
+    color: #0D9488 !important;
+    font-weight: 600;
+}
+
+/* Horizontal divider */
+hr {
+    border-color: #DCE4EC !important;
+}
+
+/* Captions */
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: #64748B !important;
+}
+
+/* Date picker calendar popup */
+div[data-baseweb="calendar"] {
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+}
+
+div[data-baseweb="calendar"] * {
+    color: #172B4D;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #E9EFF5;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #94A3B8;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #64748B;
+}
