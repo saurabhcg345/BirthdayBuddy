@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Birthday Buddy database and backups
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local exports
+*.csv
+*.xlsx
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
